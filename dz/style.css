@@ -1,0 +1,191 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #F3D7B7;
+    width: 100%;
+    padding-top: 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero_section {
+    background: #F3D7B7;
+    width: 100%;
+    align-items: center;
+    display: flex;
+}
+
+.container {
+    width: 1440px;
+    margin: 0 auto;
+    background-color: #F3D7B7;
+ 
+}
+
+.header__section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1440px;
+}
+
+.header__ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 58px;
+
+    font-size: 24px;
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: #333333;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero__left {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+    gap: 30px;
+}
+
+.hero__left__title {
+    font-size: 64px;
+}
+
+.hero__left__description {
+    font-size: 22px;
+}
+
+.hero__left__btn {
+    background: #0A775F;
+    width: 195px;
+    height: 50px;
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #FFF;
+    border: 1px solid #0A775F;
+    border-radius: 100px;
+    transition: 0.4s ease-in-out all;
+}
+
+.hero__left__btn:hover {
+    background: #F3D7B7;
+    color: #AA775F;
+}
+
+.hero__right {
+    position: relative;
+}
+
+.hero__right img:nth-child(1) {
+    position: absolute;
+    z-index: 1;
+    left: -100px;
+    top: -20px;
+    transition: 1s;
+}
+
+.hero__right img:hover:nth-child(1) {
+    transform: rotate(360deg);
+}
+
+.hero__right img:nth-child(2) {
+    width: 610px;
+    transform: translateY(70px);
+}
+
+.our-colection {
+    text-align: center;
+    font-weight: 500;
+    align-items: center;
+    justify-content: center;
+    margin-top: 80px;
+    text-transform: uppercase;
+ 
+}
+
+.box {
+    display: block;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+.cards {
+    display: flex;
+    list-style: none;
+    flex-direction: column;
+}
+
+.card-span {
+    display: block;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-li {
+    display: flex;
+    font-size: 30px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-image{
+    width: 451px;
+    height: 375px; 
+    transition: 1s;
+}
+
+.card-describe{
+    width: 350px;
+    flex-wrap: wrap;
+    font-size: 22px;
+    font-weight: 400;
+    text-align: left;
+}
+
+.cofee-name{
+    font-size: 48px;
+    font-weight: 500;
+}
+
+.footer-links{
+    display: flex;
+    list-style: none;
+    margin: 0 auto;
+    gap: 45px;
+}
+
+.foot{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0;
+}
+
+footer{
+    background: #F3D7B7;
+    width: 100%;
+    align-items: center;
+}
+
+.card-image:hover{
+transform: scale(1.1);
+
+}
